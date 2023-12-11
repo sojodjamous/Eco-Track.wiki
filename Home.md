@@ -5,8 +5,8 @@ This documentation provides a comprehensive overview of the Eco Track Platform A
 
 ## Table of Contents:
 
-Introduction
-Architecture
-API usage
-Testing
-Additional Features
+1. Introduction
+2. Architectur1. 
+3. API usage
+4. Testing
+5. Additional Features
