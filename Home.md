@@ -11,3 +11,4 @@ This documentation provides a comprehensive overview of the Eco Track Platform A
 4. Testing
 5. Additional Features
 6. Database tables
+7. External API
